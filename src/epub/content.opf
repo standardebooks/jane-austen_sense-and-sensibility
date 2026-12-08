@@ -31,36 +31,36 @@
 		<dc:title id="title">Sense and Sensibility</dc:title>
 		<meta property="file-as" refines="#title">Sense and Sensibility</meta>
 		<dc:subject id="subject-1">England--Social life and customs--19th century--Fiction</dc:subject>
-		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-3">England--Fiction</dc:subject>
-		<dc:subject id="subject-4">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-5">Love stories</dc:subject>
-		<dc:subject id="subject-6">Sisters--Fiction</dc:subject>
-		<dc:subject id="subject-7">Domestic fiction</dc:subject>
-		<dc:subject id="subject-8">Mate selection--Fiction</dc:subject>
-		<dc:subject id="subject-9">Social classes--Fiction</dc:subject>
-		<dc:subject id="subject-10">Gentry--England--Fiction</dc:subject>
-		<dc:subject id="subject-11">Regency fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008114941</meta>
+		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104235</meta>
+		<dc:subject id="subject-3">England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Young women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008114026</meta>
+		<dc:subject id="subject-5">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Sisters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008111400</meta>
+		<dc:subject id="subject-7">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh86004353</meta>
+		<dc:subject id="subject-8">Mate selection--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008107223</meta>
+		<dc:subject id="subject-9">Social classes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008111427</meta>
+		<dc:subject id="subject-10">Gentry--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">Unknown</meta>
+		<dc:subject id="subject-11">Regency fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
